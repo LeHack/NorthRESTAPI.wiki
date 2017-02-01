@@ -5,9 +5,9 @@ Przedmiot: Bazy danych
 
 Skład zespołu:
 
-1. Łukasz Hejnak (lukasz@hejnak.pl)
+1. Łukasz Hejnak (lukasz -at- hejnak dot pl)
 
-2. Piotr Skurski (peterskurki@gmail.com)
+2. Piotr Skurski (peterskurki -at- gmail dot com)
 
 ## 1. Koncepcja systemu
 ### 1.1 Cel projektu
